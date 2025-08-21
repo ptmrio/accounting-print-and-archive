@@ -1,0 +1,8 @@
+# Configuration file for Accounting Print and Archive Tool
+
+# Source folder containing PDF invoices to be processed
+# Use relative paths for portability when creating EXE
+source_folder: './offen'
+
+# Target folder where processed invoices will be moved after printing
+target_folder: './archived'
